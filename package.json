@@ -1,0 +1,24 @@
+{
+  "name": "claudebot-mc",
+  "version": "1.0.0",
+  "description": "AI Minecraft bot powered by Claude / any OpenAI-compatible API",
+  "main": "index.js",
+  "bin": {
+    "claudebot-mc": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node setup.js"
+  },
+  "keywords": ["minecraft", "mineflayer", "bot", "claude", "ai", "chatgpt"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "minecraft-data": "^3.67.0",
+    "mineflayer": "^4.23.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "openai": "^4.0.0",
+    "vec3": "^0.1.7"
+  }
+}

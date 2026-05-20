@@ -1,0 +1,27 @@
+{
+  "server": {
+    "host": "play.yourserver.com",
+    "port": 25565,
+    "version": "1.21.4"
+  },
+  "bot": {
+    "name": "ClaudeBot",
+    "language": "en",
+    "spontaneousChance": 0.10,
+    "spontaneousCooldownMs": 120000
+  },
+  "ai": {
+    "apiBase": "https://api.openai.com/v1",
+    "apiKey": "YOUR_API_KEY_HERE",
+    "model": "gpt-4o-mini",
+    "maxTokens": 300
+  },
+  "skills": {
+    "farming": true,
+    "combat": true,
+    "sleep": true,
+    "survival": true,
+    "collect": true,
+    "craft": true
+  }
+}
